@@ -1,0 +1,33 @@
+{
+  "n": 8000,
+  "simulated": true,
+  "misrepresented_count": 228,
+  "misrepresented_pct": 2.85,
+  "escalate_count": 191,
+  "escalate_pct": 2.39,
+  "escalate_capture_pct": 43.42,
+  "escalate_precision_pct": 51.83,
+  "enhanced_count": 2143,
+  "enhanced_capture_pct": 53.07,
+  "straight_through_pct": 70.83,
+  "straight_through_missed": 8,
+  "review_all_workload_cut_pct": 97.61,
+  "single_flag_precision_pct": 2.61,
+  "two_flag_precision_pct": 18.14,
+  "flag_rates_bad": {
+    "income_mismatch_gt15pct": 47.4,
+    "employer_unverifiable": 37.3,
+    "document_inconsistency": 44.7,
+    "frequent_credit_enquiries": 44.3,
+    "round_trip_deposits": 30.3,
+    "address_mismatch": 28.5
+  },
+  "flag_rates_clean": {
+    "income_mismatch_gt15pct": 6.4,
+    "employer_unverifiable": 4.1,
+    "document_inconsistency": 5.0,
+    "frequent_credit_enquiries": 10.0,
+    "round_trip_deposits": 2.9,
+    "address_mismatch": 5.7
+  }
+}
